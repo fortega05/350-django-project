@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learning Log</title>
+  <title>Digital Recipe Book</title>
 
   {% load django_bootstrap5 %}
   {% bootstrap_css %}
@@ -14,7 +14,7 @@
   <nav class="navbar navbar-expand-md navbar-light bg-light mb-4 border">
     <div class="container-fluid">
       <a class="navbar-brand" href="{% url 'learning_logs:index' %}">
-        Learning Log</a>
+        Digital Recipe Book</a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
         data-bs-target="#navbarCollapse" aria-controls="navbarCollapse"
@@ -26,7 +26,7 @@
         <ul class="navbar-nav me-auto mb-2 mb-md-0">
           <li class="nav-item">
             <a class="nav-link" href="{% url 'learning_logs:topics' %}">
-              Topics</a></li>
+              Categories</a></li>
         </ul> <!-- End of links on left side of navbar -->
 
         <!-- Account-related links -->
